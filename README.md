@@ -1,7 +1,7 @@
  <h1 align="center">
   Hello, fellow &lt; developers /&gt;
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  <h4 align="center">PHP & Symfony Developer | Full Stack Developer from Hamburg, Germany</h4>
+  <h4 align="center">Full Stack Developer | Hamburg, Germany</h4>
   <div align="center">
     <a href="YOUR_PORTFOLIO_URL" target="_blank">🌐 My Portfolio</a>
     <br/><br/>
@@ -17,11 +17,9 @@
 
 :telescope: I'm a Computer Science Engineer passionate about Full Stack Development.
 
-:computer: Experienced in developing web and mobile applications using PHP, Symfony and React.
+:computer: Building web and mobile applications with PHP, Symfony and React.
 
-:seedling: Currently focusing on improving my PHP & Symfony skills.
-
-:rocket: Also familiar with the MERN Stack (MongoDB, Express, React, Node.js).
+:rocket:  Also enjoy working with MongoDB, Express, React and Node.js (MERN Stack).
 
 :mailbox: How to reach me: henaaslam111@gmail.com
 
@@ -69,7 +67,6 @@
   <img src="https://a11ybadges.com/badge?logo=railway" height="29" width="100"/>
   <img src="https://a11ybadges.com/badge?logo=git" height="29" width="80"/>
   <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SheCodes-EC5E9B?style=for-the-badge&logo=codecademy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white"/>
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white"/>
