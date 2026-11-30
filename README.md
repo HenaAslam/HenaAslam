@@ -1,13 +1,14 @@
-👋 Hello, fellow developers!
-
-<h1 align="center">
+ <h1 align="center">
   Hello, fellow &lt; developers /&gt;
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
   <h4 align="center">PHP & Symfony Developer | Full Stack Developer from Hamburg, Germany</h4>
   <div align="center">
+    <a href="YOUR_PORTFOLIO_URL" target="_blank">🌐 My Portfolio</a>
+    <br/><br/>
     <img src="https://media.giphy.com/media/9PhdJO4CMfyfXDCnko/giphy.gif" width="100"/>
   </div>
-  <img src="https://komarev.com/ghpvc/?username=HenaAslam&style=flat-square&color=blue" alt="Profile views"/>
+
+  <img src="https://komarev.com/ghpvc/?username=HenaAslam&style=flat-square&color=blue" alt=""/>
 </h1>
 
 <div>
@@ -16,9 +17,11 @@
 
 :telescope: I'm a Computer Science Engineer passionate about Full Stack Development.
 
-:computer: Currently focusing on PHP and Symfony development.
+:computer: Experienced in developing web and mobile applications using PHP, Symfony and React.
 
-:seedling: Also experienced in and continuously improving my MERN Stack skills (MongoDB, Express, React, Node.js).
+:seedling: Currently focusing on improving my PHP & Symfony skills.
+
+:rocket: Also familiar with the MERN Stack (MongoDB, Express, React, Node.js).
 
 :mailbox: How to reach me: henaaslam111@gmail.com
 
@@ -48,7 +51,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-:hammer_and_wrench: Frameworks and Libraries :
+:hammer_and_wrench: Frameworks and libraries :
 
 <p>
   <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white"/>
@@ -66,6 +69,7 @@
   <img src="https://a11ybadges.com/badge?logo=railway" height="29" width="100"/>
   <img src="https://a11ybadges.com/badge?logo=git" height="29" width="80"/>
   <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SheCodes-EC5E9B?style=for-the-badge&logo=codecademy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white"/>
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white"/>
